@@ -1,0 +1,8 @@
+{
+  "name": "CLAUGER Planning MOE",
+  "description": "Application professionnelle de gestion de planning de chantier (Gantt) pour Maître d'Oeuvre, avec gestion des entreprises, ressources et modèles de tâches.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
